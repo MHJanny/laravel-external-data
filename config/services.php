@@ -35,4 +35,10 @@ return [
         ],
     ],
 
+    /**
+     * The data source to use for importing data.
+     *
+     * Supported: "dummyjson", "jsonplaceholder"
+     */
+    'data_source' => env('DATA_SOURCE', 'dummyjson'),
 ];
